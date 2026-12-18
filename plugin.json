@@ -1,0 +1,17 @@
+{
+  "name": "dat-automated-weekly-analytics-memo",
+  "displayName": "Generating Concise Weekly Business Performance Memos from Data (Tạo bản ghi nhớ hiệu suất kinh doanh hàng tuần (WBR) ngắn gọn từ dữ liệu)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-automated-weekly-analytics-memo",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Generating Concise Weekly Business Performance Memos from Data | Tạo bản ghi nhớ hiệu suất kinh doanh hàng tuần (WBR) ngắn gọn từ dữ liệu - Tổng hợp bảng KPI tuần",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-automated-weekly-analytics-memo (Tạo bản ghi nhớ hiệu suất kinh doanh hàng tuần (WBR) ngắn gọn từ dữ liệu) to my current task",
+    "Validate inputs and checklist for dat-automated-weekly-analytics-memo"
+  ]
+}
